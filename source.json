@@ -1,0 +1,24 @@
+{
+  "schema": "yodx-source-v1",
+  "id": "song367.youtube",
+  "version": "1.0.0",
+  "publisher": "Song367",
+  "name": "YouTube",
+  "description": {
+    "zh": "导入 YouTube 点赞视频，保留来源链接和时间戳。支持按需同步和定时同步。",
+    "en": "Import liked YouTube videos with source links and timestamps. Sync on demand or on a schedule."
+  },
+  "bridge": "youtube",
+  "collection": "liked-videos",
+  "hosts": [
+    "youtube.com",
+    "www.youtube.com",
+    "m.youtube.com",
+    "youtu.be"
+  ],
+  "capabilities": [
+    "connect",
+    "import",
+    "schedule"
+  ]
+}

@@ -1,0 +1,9 @@
+*.pem
+*.p8
+*.der
+*.key
+*.dpapi
+*.pfx
+.env*
+node_modules/
+yodx-source.json
